@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Successful - Foodify</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .success-container {
+            background: white;
+            width: 450px;
+            padding: 45px 35px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .success-icon {
+            width: 90px;
+            height: 90px;
+            margin: 0 auto 25px;
+            background: #28a745;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #28a745;
+            margin-bottom: 15px;
+            font-size: 30px;
+        }
+
+        .message {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .order-message {
+            background: #f1fff4;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            margin: 5px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .home-btn {
+            background: #ff5722;
+            color: white;
+        }
+
+        .menu-btn {
+            background: #333;
+            color: white;
+        }
+
+        .btn:hover {
+            opacity: 0.85;
+        }
+
+        .brand {
+            margin-top: 25px;
+            color: #ff5722;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="success-container">
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+        <h1>Order Confirmed!</h1>
+
+        <p class="message">
+            Thank you for ordering with Foodify.
+            Your order has been placed successfully.
+        </p>
+
+        <div class="order-message">
+            🍔 Your food is being prepared.<br>
+            🚴 It will be delivered to you soon!
+        </div>
+
+        <a href="register.html" class="btn home-btn">
+            Go to Home
+        </a>
+
+        <a href="restaurant.html" class="btn menu-btn">
+            Order More
+        </a>
+
+        <div class="brand">
+            ❤️ Foodify
+        </div>
+
+    </div>
+
+</body>
+</html>
