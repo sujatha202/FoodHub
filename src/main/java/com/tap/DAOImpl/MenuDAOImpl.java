@@ -18,7 +18,7 @@ public class MenuDAOImpl implements MenuDAO {
     private Connection con;
 
     private static final String INSERT_QUERY =
-            "INSERT INTO menu(rsestaurantId,itemName,description,price,isAvailable,category,createdAt,updatedAt,deletedAt) VALUES(?,?,?,?,?,?,?,?,?)";
+            "INSERT INTO menu(restaurantId,itemName,description,price,isAvailable,category,createdAt,updatedAt,deletedAt) VALUES(?,?,?,?,?,?,?,?,?)";
 
     private static final String GET_QUERY =
             "SELECT * FROM menu WHERE menuId=?";
